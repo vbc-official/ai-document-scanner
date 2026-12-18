@@ -1,16 +1,7 @@
 ---
 name: ai-document-scanner
-description: >
-  Extract, clean, structure, and validate OCR text and tables from scanned documents.
-  Trích xuất, làm sạch, chuẩn hóa văn bản và bảng biểu từ ảnh chụp tài liệu.
-metadata:
-  title: "AI Document Scanner"
-  group: "Global Bilingual"
-  target_users: "Admin, Finance, Operations / Hành chính, Kế toán, Vận hành"
-  menu_categories:
-    - "Documents"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Document Scanner: >
 ---
 
 # AI Document Scanner
