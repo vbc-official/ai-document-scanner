@@ -72,6 +72,14 @@ Khi soạn thảo hoặc xuất bản in văn bản hành chính, hợp đồng,
 
 Mẫu HTML/CSS in A4 chuẩn được đính kèm tại `templates/mau-van-ban-a4-nd30.html`.
 
+## English Overview & Agent Prompts
+
+- **Summary:** Extract, clean, structure, and validate OCR text and tables from scanned documents
+- **Target Audience:** Admin, Finance, Operations
+- **Operating Manual:** See [skills/ai-document-scanner/SKILL.md](./skills/ai-document-scanner/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-document-scanner to extract, clean, structure, and validate OCR text and tables from scanned documents."*
+
 ---
 
 ## License / Giấy phép

@@ -1,7 +1,7 @@
 ---
 name: ai-document-scanner
 description: >-
-  Use when applying AI Document Scanner: >
+  Use when you need to extract, clean, structure, and validate OCR text and tables from scanned documents | Kích hoạt khi cần trích xuất, làm sạch và chuẩn hóa văn bản, bảng biểu từ ảnh chụp tài liệu.
 ---
 
 # AI Document Scanner

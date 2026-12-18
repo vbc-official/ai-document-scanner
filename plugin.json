@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-document-scanner",
   "homepage": "https://github.com/vbc-official",
-  "description": "Extract, clean, structure, and validate OCR text and tables from scanned documents. Trích xuất, làm sạch và chuẩn hóa văn bản, bảng biểu từ ảnh chụp tài liệu. Target: Admin, Finance, Operations / Hành chính, Kế toán, Vận hành.",
+  "description": "Extract, clean, structure, and validate OCR text and tables from scanned documents | Trích xuất, làm sạch và chuẩn hóa văn bản, bảng biểu từ ảnh chụp tài liệu",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Làm sạch văn bản OCR / Clean noisy OCR text: Fixing broken line wraps, header/footer artifacts, and corrupted Vietnamese diacritics",
